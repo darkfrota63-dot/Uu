@@ -1944,7 +1944,7 @@ task.spawn(function()
     PrevBtn.Size = UDim2.new(0, 50, 0, 40)
     PrevBtn.Position = UDim2.new(0.5, -85, 0, 0)
     PrevBtn.BackgroundColor3 = Color3.fromRGB(30, 30, 35)
-    PrevBtn.Text = "⏮"
+    PrevBtn.Text = "《《"
     PrevBtn.TextColor3 = Color3.fromRGB(255,255,255)
     PrevBtn.Font = Enum.Font.GothamBold
     PrevBtn.TextSize = 20
@@ -1968,7 +1968,7 @@ task.spawn(function()
     NextBtn.Size = UDim2.new(0, 50, 0, 40)
     NextBtn.Position = UDim2.new(0.5, 35, 0, 0)
     NextBtn.BackgroundColor3 = Color3.fromRGB(30, 30, 35)
-    NextBtn.Text = "⏭"
+    NextBtn.Text = "》》"
     NextBtn.TextColor3 = Color3.fromRGB(255,255,255)
     NextBtn.Font = Enum.Font.GothamBold
     NextBtn.TextSize = 20
@@ -1997,7 +1997,7 @@ task.spawn(function()
         currentSound.Parent = game:GetService("SoundService")
         currentSound:Play()
         isPlaying = true
-        PlayBtn.Text = "⏸"
+        PlayBtn.Text = "■"
         UpdateUI()
 
         currentSound.Ended:Connect(function()
@@ -2017,7 +2017,7 @@ task.spawn(function()
                 PlaySong(currentIndex)
             end
             isPlaying = true
-            PlayBtn.Text = "⏸"
+            PlayBtn.Text = "■"
         end
     end
 
